@@ -12,8 +12,7 @@ import "leaflet/dist/leaflet.css";
 
 window.L = L;
 
-const API_URL = "http://127.0.0.1:8000/api/routes/analyze/";
-
+const API_URL = "https://spotter-weather-routing-12et.onrender.com/api/routes/analyze/";
 function HeatmapLayer({ points }) {
   const map = useMap();
   const heatRef = useRef(null);
